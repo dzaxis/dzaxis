@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Untuk Nabila Salsa Oktrino — jangan badmood ya</title>
+<meta name="description" content="Halaman kecil berisi kata-kata semangat, kartu semangat, dan game receh buat Nabila Salsa Oktrino.">
+<meta name="theme-color" content="#FFF3F6">
+
+<meta property="og:title" content="Untuk Nabila Salsa Oktrino">
+<meta property="og:description" content="Badmood boleh, nyerah enggak.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23FFF3F6'/><path d='M50 86S14 61 14 37a19 19 0 0 1 36-8 19 19 0 0 1 36 8c0 24-36 49-36 49z' fill='%23FF4D97' stroke='%23201A3A' stroke-width='7' stroke-linejoin='round'/></svg>">
+</head>
+<body>
+
+<div class="halftone" aria-hidden="true"></div>
+
+<header class="topbar">
+  <span class="topbar__mark">✦</span>
+  <span class="topbar__line">dari aku, buat kamu</span>
+  <span class="topbar__name">Nabila Salsa Oktrino</span>
+</header>
+
+<main>
+
+  <section class="hero">
+    <p class="hero__for">Halo, Nabila Salsa Oktrino <span class="wave" aria-hidden="true">👋</span></p>
+    <h1 class="hero__title">Badmood<br>boleh,<br>nyerah enggak.</h1>
+    <p class="hero__lead">
+      Halaman ini isinya hal-hal yang sering lupa aku bilang: kamu oke, pelan-pelan juga boleh,
+      dan besok belum tentu seburuk yang kamu pikirin sekarang. Ada kata-kata semangat,
+      satu game receh, sama tombol khusus buat ngilangin badmood.
+    </p>
+    <div class="hero__actions">
+      <a class="btn btn--pink" href="#semangat">Tarik kartu semangat</a>
+      <a class="btn btn--plain" href="#main">Main tangkap bintang</a>
+    </div>
+
+    <div class="sticker sticker--a" aria-hidden="true">
+      <svg viewBox="0 0 100 100"><path class="fill-y" d="M50 2l12 30 32 2-25 20 9 31-28-18-28 18 9-31L6 34l32-2z"/></svg>
+    </div>
+    <div class="sticker sticker--b" aria-hidden="true">
+      <svg viewBox="0 0 100 100"><circle class="fill-m" cx="50" cy="50" r="46"/><circle class="ink-fill" cx="50" cy="50" r="18"/></svg>
+    </div>
+    <div class="sticker sticker--c" aria-hidden="true">
+      <svg viewBox="0 0 100 100"><path class="fill-p" d="M50 88S8 62 8 34a22 22 0 0 1 42-9 22 22 0 0 1 42 9c0 28-42 54-42 54z"/></svg>
+    </div>
+  </section>
+
+  <section class="pep" aria-labelledby="pep-title">
+    <div class="pep__inner">
+      <h2 id="pep-title" class="sec__title">Lagi badmood sekarang?</h2>
+      <p class="sec__sub">Tekan tombolnya. Aku gantian ngomong.</p>
+      <button type="button" id="pepBtn" class="squish">Aku lagi badmood</button>
+      <p id="pepText" class="pep__text" aria-live="polite">Belum ada yang keluar. Tekan dulu tombolnya.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="semangat" aria-labelledby="semangat-title">
+    <h2 id="semangat-title" class="sec__title">Kartu semangat</h2>
+    <p class="sec__sub">Satu tarikan, satu kalimat. Tarik lagi kapan pun, nggak ada batasnya.</p>
+
+    <div class="deck">
+      <div class="card" id="quoteCard">
+        <p class="card__text" id="quoteText">Tekan tombol di bawah buat narik kartu pertama.</p>
+        <p class="card__meta" id="quoteMeta" aria-live="polite">0 / 14</p>
+      </div>
+      <div class="deck__actions">
+        <button type="button" class="btn btn--pink" id="drawBtn">Tarik kartu</button>
+        <button type="button" class="btn btn--plain" id="shuffleBtn">Acak ulang</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="main" aria-labelledby="main-title">
+    <h2 id="main-title" class="sec__title">Tangkap bintang</h2>
+    <p class="sec__sub">
+      Gerakin keranjangnya pakai jari atau tombol panah <kbd>←</kbd> <kbd>→</kbd>.
+      Kamu punya 30 detik. Bintang kuning dapat 1 poin, hati dapat 3 poin. Nggak ada yang dihukum kalau kelewat.
+    </p>
+
+    <div class="hud">
+      <div class="hud__item"><span class="hud__label">Skor</span><span class="hud__value" id="scoreVal" aria-live="polite">0</span></div>
+      <div class="hud__item"><span class="hud__label">Waktu</span><span class="hud__value" id="timeVal">30</span></div>
+    </div>
+
+    <div class="arena" id="arena" tabindex="0" role="application" aria-label="Arena game tangkap bintang. Gunakan panah kiri dan kanan untuk menggerakkan keranjang.">
+      <div class="arena__ground" aria-hidden="true"></div>
+      <div class="basket" id="basket" aria-hidden="true">
+        <svg viewBox="0 0 100 50" preserveAspectRatio="none">
+          <path d="M6 4 H94 L83 46 H17 Z" fill="#FF4D97" stroke="#201A3A" stroke-width="6" stroke-linejoin="round"/>
+        </svg>
+      </div>
+
+      <div class="overlay" id="overlay" role="status">
+        <div class="overlay__panel">
+          <p class="overlay__title" id="overlayTitle">Siap?</p>
+          <p class="overlay__body" id="overlayBody">Tangkap bintang yang jatuh selama 30 detik. Santai aja, nggak ada yang rugi.</p>
+          <button type="button" class="btn btn--pink" id="startBtn">Mulai main</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="alasan" aria-labelledby="alasan-title">
+    <h2 id="alasan-title" class="sec__title">Alasan kamu itu layak dicintai</h2>
+    <ul class="reasons">
+      <li>Kamu nanya kabar orang duluan sebelum cerita soal diri kamu sendiri.</li>
+      <li>Kamu mikir keras soal hal yang orang lain lewatkan begitu aja.</li>
+      <li>Kamu tetap ngerjain yang harus dikerjain, walau lagi nggak ada energi.</li>
+      <li>Kamu maafin orang, tapi tetap jaga hati kamu sendiri.</li>
+      <li>Kamu bisa tidur sambil marah-marah sebentar, dan itu sehat.</li>
+      <li>Kamu dengerin sampai selesai, tanpa buru-buru nyela.</li>
+      <li>Kamu masih percaya hal baik tentang orang, padahal udah pernah kecewa.</li>
+      <li>Kamu ada. Dan itu udah lebih dari cukup buat hari ini.</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <p class="foot__line">Dibuat pelan-pelan, sama aku, buat kamu.</p>
+  <p class="foot__small">Kapan pun badmood, balik ke sini. Halamannya nggak kemana-mana.</p>
+</footer>
+
+<script src="./app.js"></script>
+</body>
+</html>

@@ -34,35 +34,28 @@ Lalu buka `http://localhost:8000`.
 
 ### 1. Buat repository
 
-Buat repo baru di GitHub (nama bebas, contoh: `untuk-nabila`), **tanpa** README, `.gitignore`, atau lisensi.
+Repository `dzaxis/dzaxis` sudah dibuat dan sudah terhubung ke folder ini, jadi langkah ini bisa dilewati.
+Kalau bikin dari nol: buat repo baru di GitHub (tanpa README, `.gitignore`, atau lisensi).
 
 ### 2. Push kodenya
 
 Dari folder ini, jalankan:
 
 ```bash
-git init
 git add .
 git commit -m "Untuk Nabila: kata semangat + game tangkap bintang"
-git branch -M main
-git remote add origin https://github.com/USERNAME/UNTUK-NABILA.git
 git push -u origin main
 ```
 
-Ganti `USERNAME` dan `UNTUK-NABILA` dengan punya kamu.
+### 3. GitHub Pages
 
-### 3. Nyalakan GitHub Pages
-
-1. Buka tab **Settings** di repository.
-2. Pilih **Pages** di menu kiri.
-3. Di bagian **Build and deployment**, pilih **Source: GitHub Actions**.
-4. Simpan.
+Sudah aktif: **Settings → Pages → Source: GitHub Actions**.
 
 Workflow di `.github/workflows/deploy.yml` jalan otomatis tiap kali kamu push ke `main`.
 Tunggu 1–2 menit di tab **Actions**, selesai. Situsnya ada di:
 
 ```
-https://USERNAME.github.io/UNTUK-NABILA/
+https://dzaxis.github.io/dzaxis/
 ```
 
 ### 4. Update isi kata-kata

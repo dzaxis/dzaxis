@@ -261,6 +261,7 @@
         continue;
       }
 
+      if (f.y + f.size >= groundTop) { removeFaller(i); continue; }
       if (f.y > rect.height) removeFaller(i);
     }
 

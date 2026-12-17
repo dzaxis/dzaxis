@@ -52,7 +52,7 @@ h1, h2 {
   font-family: var(--display);
   font-weight: 900;
   font-variation-settings: "opsz" 144;
-  line-height: 0.95;
+  line-height: 1.08;
   letter-spacing: -0.02em;
   margin: 0;
 }
@@ -111,7 +111,8 @@ kbd {
 
 .hero__title {
   font-size: clamp(3.2rem, 3rem + 11vw, 9.5rem);
-  text-shadow: 0.055em 0.055em 0 var(--pink);
+  line-height: 1.12;
+  text-shadow: 0.05em 0.05em 0 var(--pink);
   margin-bottom: 1.6rem;
 }
 

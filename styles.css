@@ -124,6 +124,56 @@ kbd {
 
 .hero__actions { display: flex; flex-wrap: wrap; gap: 1rem; }
 
+/* ---------- foto ---------- */
+
+.portrait {
+  max-width: 68rem;
+  margin: 0 auto;
+  padding: 0 clamp(1.1rem, 5vw, 3.5rem) var(--gap);
+}
+
+.portrait__inner {
+  display: grid;
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+}
+
+.portrait__frame {
+  margin: 0;
+  max-width: min(100%, 22rem);
+  justify-self: center;
+  background: var(--paper-2);
+  border: 3px solid var(--ink);
+  border-radius: 3px;
+  box-shadow: 8px 8px 0 var(--ink);
+  padding: 10px 10px 0;
+  rotate: -1.6deg;
+}
+
+.portrait__frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 2px solid var(--ink);
+}
+
+.portrait__frame figcaption {
+  font-family: var(--display);
+  font-style: italic;
+  font-weight: 700;
+  font-size: 1.05rem;
+  text-align: center;
+  padding: 0.85rem 0.25rem 1rem;
+}
+
+.portrait__copy p { max-width: 34rem; margin: 0 0 1.2rem; }
+.portrait__copy p:last-child { margin-bottom: 0; }
+
+@media (min-width: 860px) {
+  .portrait__inner { grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); }
+  .portrait__frame { justify-self: start; }
+}
+
 /* ---------- buttons ---------- */
 
 .btn {

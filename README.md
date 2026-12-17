@@ -10,6 +10,7 @@ Semua statis — HTML, CSS, JavaScript biasa. Nggak ada build, nggak ada install
 | Bagian | Isi |
 | --- | --- |
 | Hero | Sapaan + judul besar |
+| Foto | Fotonya dipasang berbingkai kayak polaroid |
 | Tombol badmood | Sekali tekan → langsung keluar kalimat penyemangat acak |
 | Kartu semangat | 14 kalimat, ditarik satu per satu, bisa diacak ulang |
 | Tangkap bintang | Game 30 detik: kejar bintang jatuh pakai keranjang, hati = 3 poin |
